@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Краща Шаурма у Місті</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    
+    <header>
+        <div class="logo">🌯 Шаурма-King</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section id="hero" class="hero">
+        <h1>Найсоковитіша шаурма у твоєму місті</h1>
+        <p>Свіже м'ясо, фірмові соуси та хрусткий лаваш</p>
+        <a href="#menu" class="btn">Переглянути меню</a>
+    </section>
+
+    <!-- Розділ меню страви -->
+    <section id="menu" class="menu-section">
+        <h2>Наше Меню</h2>
+        
+        <!-- Кнопки фільтрації -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Все</button>
+            <button class="filter-btn" data-category="classic">Класична</button>
+            <button class="filter-btn" data-category="cheese">Сирна</button>
+            <button class="filter-btn" data-category="spicy">Гостра</button>
+        </div>
+
+        
+        <div class="menu-grid">
+            <div class="card" data-category="classic">
+                <h3>Шаурмяу Класична</h3>
+                <p>Кошка гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">120 ₴</span>
+            </div>
+            <div class="card" data-category="cheese">
+                <h3>Шаургав Сирна</h3>
+                <p>гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">140 ₴</span>
+            </div>
+            <div class="card" data-category="spicy">
+                <h3>крилшки голубя</h3>
+                <p>крилшки голубя спиздинй хлеби</p>
+                <span class="price">150 ₴</span>
+            </div>
+            <div class="card" data-category="classic">
+                <h3>Шаурма з москаля</h3>
+                <p>Ніжна москаля, маринована цибуля, свіжа зелень, фірмовий с потужнйми соус.</p>
+                <span class="price">160 ₴</span>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="contacts">
+        <p>📍 Вулиця Смачна, 15 | 📞 +380 (99) 123-45-67</p>
+        <p>© 2026 Шаурма-King. Всі права захищені.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Краща Шаурма у Місті</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка з меню навігації -->
+    <header>
+        <div class="logo">🌯 Шаурма-King</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Головний банер -->
+    <section id="hero" class="hero">
+        <h1>Найсоковитіша шаурма у твоєму місті</h1>
+        <p>Свіже м'ясо, фірмові соуси та хрусткий лаваш</p>
+        <a href="#menu" class="btn">Переглянути меню</a>
+    </section>
+
+    <!-- Розділ меню страви -->
+    <section id="menu" class="menu-section">
+        <h2>Наше Меню</h2>
+        
+        <!-- Кнопки фільтрації -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Все</button>
+            <button class="filter-btn" data-category="classic">Класична</button>
+            <button class="filter-btn" data-category="cheese">Сирна</button>
+            <button class="filter-btn" data-category="spicy">Гостра</button>
+        </div>
+
+        
+        <div class="menu-grid">
+            <div class="card" data-category="classic">
+                <h3>Шаурмяу Класична</h3>
+                <p>Кошка гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">120 ₴</span>
+            </div>
+            <div class="card" data-category="cheese">
+                <h3>Шаургав Сирна</h3>
+                <p>гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">140 ₴</span>
+            </div>
+            <div class="card" data-category="spicy">
+                <h3>крилшки голубя</h3>
+                <p>крилшки голубя спиздинй хлеби</p>
+                <span class="price">150 ₴</span>
+            </div>
+            <div class="card" data-category="classic">
+                <h3>Шаурма з москаля</h3>
+                <p>Ніжна москаля, маринована цибуля, свіжа зелень, фірмовий с потужнйми соус.</p>
+                <span class="price">160 ₴</span>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="contacts">
+        <p>📍 Вулиця Смачна, 15 | 📞 +380 (99) 123-45-67</p>
+        <p>© 2026 Шаурма-King. Всі права захищені.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Краща Шаурма у Місті</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка з меню навігації -->
+    <header>
+        <div class="logo">🌯 Шаурма-King</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Головна</a></li>
+                <li><a href="#menu">Меню</a></li>
+                <li><a href="#contacts">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Головний банер -->
+    <section id="hero" class="hero">
+        <h1>Найсоковитіша шаурма у твоєму місті</h1>
+        <p>Свіже м'ясо, фірмові соуси та хрусткий лаваш</p>
+        <a href="#menu" class="btn">Переглянути меню</a>
+    </section>
+
+    <!-- Розділ меню страви -->
+    <section id="menu" class="menu-section">
+        <h2>Наше Меню</h2>
+        
+        <!-- Кнопки фільтрації -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-category="all">Все</button>
+            <button class="filter-btn" data-category="classic">Класична</button>
+            <button class="filter-btn" data-category="cheese">Сирна</button>
+            <button class="filter-btn" data-category="spicy">Гостра</button>
+        </div>
+
+        
+        <div class="menu-grid">
+            <div class="card" data-category="classic">
+                <h3>Шаурмяу Класична</h3>
+                <p>Кошка гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">120 ₴</span>
+            </div>
+            <div class="card" data-category="cheese">
+                <h3>Шаургав Сирна</h3>
+                <p>гриль, прошлогодний томати, огірок, капуста, фірмовий часниковий соус.</p>
+                <span class="price">140 ₴</span>
+            </div>
+            <div class="card" data-category="spicy">
+                <h3>крилшки голубя</h3>
+                <p>крилшки голубя спиздинй хлеби</p>
+                <span class="price">150 ₴</span>
+            </div>
+            <div class="card" data-category="classic">
+                <h3>Шаурма з москаля</h3>
+                <p>Ніжна москаля, маринована цибуля, свіжа зелень, фірмовий с потужнйми соус.</p>
+                <span class="price">160 ₴</span>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer id="contacts">
+        <p>📍 Вулиця Смачна, 15 | 📞 +380 (99) 123-45-67</p>
+        <p>© 2026 Шаурма-King. Всі права захищені.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
